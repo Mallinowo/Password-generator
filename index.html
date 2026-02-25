@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/password-protection_15254518.png">
+</head>
+<body>
+    <div class="container">
+        <h1>Password Generator</h1>
+        <div class="password-display">
+            <div id="password">Click "Generate Password"</div>
+            <div class="strength-indicator">
+                <div class="strength-bar" id="strengthBar"></div>
+            </div>
+            <div class="strength-text" id="strengthText"></div>
+        </div>
+
+        <div class="controls">
+            <div class="control-group">
+                <label>Password Length:</label>
+                <div class="length-control">
+                    <input type="range" id="lengthSlider" min="6" max="30" value="12">
+                    <input type="number" id="lengthInput" min="6" max="30" value="12">
+                </div>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="uppercase" checked>
+                <label for="uppercase">Big letters (A-Z)</label>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="lowercase" checked>
+                <label for="lowercase">Small letters (a-z)</label>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="numbers" checked>
+                <label for="numbers">Numery (0-9)</label>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="symbols" checked>
+                <label for="symbols">Special characters (!@#$%^&*)</label>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button id="generateBtn">Generate Password</button>
+            <button id="copyBtn">Copy</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

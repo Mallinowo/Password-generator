@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Space Mono', monospace;
+    background: #0a0a0a;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #fff;
+}
+
+.container {
+    background: #1a1a1a;
+    padding: 50px 40px;
+    border-radius: 4px;
+    border: 1px solid #2a2a2a;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.8);
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 40px;
+    font-size: 24px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.password-display {
+    background: #0f0f0f;
+    padding: 25px;
+    border-radius: 4px;
+    margin-bottom: 30px;
+    border: 1px solid #2a2a2a;
+}
+
+#password {
+    font-size: 20px;
+    font-family: 'Space Mono', monospace;
+    color: #ffffff;
+    word-break: break-all;
+    min-height: 28px;
+    user-select: all;
+    letter-spacing: 1px;
+}
+
+.strength-indicator {
+    margin-top: 20px;
+    height: 4px;
+    background: #2a2a2a;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.strength-bar {
+    height: 100%;
+    width: 0%;
+    transition: all 0.3s ease;
+    border-radius: 2px;
+}
+
+.strength-text {
+    text-align: right;
+    margin-top: 10px;
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.controls {
+    margin-bottom: 30px;
+}
+
+.control-group {
+    margin-bottom: 25px;
+}
+
+.control-group > label {
+    display: block;
+    margin-bottom: 12px;
+    color: #aaa;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.length-control {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+input[type="range"] {
+    flex: 1;
+    height: 4px;
+    border-radius: 2px;
+    background: #2a2a2a;
+    outline: none;
+    -webkit-appearance: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 2px;
+    background: #ffffff;
+    cursor: pointer;
+}
+
+input[type="range"]::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border-radius: 2px;
+    background: #ffffff;
+    cursor: pointer;
+    border: none;
+}
+
+input[type="number"] {
+    width: 70px;
+    padding: 8px 12px;
+    background: #0f0f0f;
+    border: 1px solid #2a2a2a;
+    border-radius: 4px;
+    color: #ffffff;
+    font-size: 14px;
+    text-align: center;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: #444;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 12px 0;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 12px;
+    cursor: pointer;
+    accent-color: #ffffff;
+    background: #0f0f0f;
+    border: 1px solid #2a2a2a;
+}
+
+.checkbox-group label {
+    cursor: pointer;
+    color: #aaa;
+    font-size: 14px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    flex: 1;
+    padding: 16px;
+    border: 1px solid #2a2a2a;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: #0f0f0f;
+    color: #ffffff;
+}
+
+button:hover {
+    background: #2a2a2a;
+    border-color: #444;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+#copyBtn.copied {
+    background: #1a1a1a;
+    border-color: #444;
+}
+
+.weak { background: #ff4444; }
+.medium { background: #ffaa00; }
+.strong { background: #00ff00; }
+.weak-text { color: #ff4444; }
+.medium-text { color: #ffaa00; }
+.strong-text { color: #00ff00; }
